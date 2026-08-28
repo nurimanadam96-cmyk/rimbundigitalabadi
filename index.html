@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PT. Rimbun Digital Abadi — Paket Layanan</title>
+  <style>
+    *{box-sizing:border-box; font-family:'Segoe UI',sans-serif; margin:0; padding:0}
+    body{background:#f0f7f4; color:#2d3d3a; line-height:1.6; padding:20px}
+    .container{max-width:900px; margin:0 auto}
+    h1{text-align:center; color:#2f6b5c; margin-bottom:5px}
+    .sub{text-align:center; color:#5a7d72; margin-bottom:30px}
+    .paket-card{background:#fff; border-radius:16px; padding:22px; margin-bottom:18px; box-shadow:0 4px 12px rgba(0,0,0,.05); border-left:5px solid #4caf8f; transition:transform .2s}
+    .paket-card:hover{transform:translateY(-3px)}
+    .paket-header{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:10px}
+    .nama-paket{font-size:19px; font-weight:700; color:#2f6b5c}
+    .harga{font-size:17px; font-weight:600; color:#2e8b74}
+    .detail{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:10px 0}
+    .label{font-size:14px; color:#667}
+    .nilai{font-weight:500}
+    .form-bidang{margin-top:12px}
+    select, input, textarea{width:100%; padding:10px; border-radius:8px; border:1px solid #cde0d9; margin-top:6px; font-size:15px}
+    button{background:linear-gradient(135deg,#2f6b5c,#3f8c7a); color:#fff; border:none; padding:12px 24px; border-radius:10px; font-size:16px; font-weight:600; width:100%; cursor:pointer; margin-top:15px}
+    button:hover{opacity:.95}
+    .hasil{margin-top:18px; padding:15px; background:#e8f5f0; border-radius:10px; display:none}
+    .peringatan{background:#fff3cd; border-left:4px solid #ffc107; padding:12px; border-radius:8px; margin-bottom:20px; color:#856404}
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>🌳 PT. Rimbun Digital Abadi</h1>
+  <p class="sub">Solusi Pertumbuhan Akun Media Sosial Secara Aman & Berkelanjutan ✅</p>
+
+  <div class="peringatan">
+    ⚠️ <strong>Komitmen Kami:</strong> Semua layanan fokus pada audiens nyata, konten berkualitas, strategi organik — tanpa risiko pelanggaran aturan platform & hukum yang berlaku.
+  </div>
+
+  <div class="paket-card" id="paket1">
+    <div class="paket-header">
+      <span class="nama-paket">🌱 Paket Pemula</span>
+      <span class="harga">Rp10.000 – Rp50.000</span>
+    </div>
+    <div class="detail">
+      <div><span class="label">Estimasi Jangkauan:</span> <span class="nilai">100 – 1.000 Orang Nyata</span></div>
+      <div><span class="label">Jenis Layanan:</span> <span class="nilai">Penyebar Konten / Interaksi Organik Dasar</span></div>
+    </div>
+    <div class="form-bidang">
+      <label>Pilih Jenis Akun:</label>
+      <select class="jenis-akun" data-harga-min="10000" data-harga-maks="50000">
+        <option value="">-- Pilih --</option>
+        <option value="Instagram">Instagram</option>
+        <option value="TikTok">TikTok</option>
+        <option value="YouTube">YouTube</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="paket-card" id="paket2">
+    <div class="paket-header">
+      <span class="nama-paket">🌿 Paket Berkembang</span>
+      <span class="harga">Rp50.000 – Rp200.000</span>
+    </div>
+    <div class="detail">
+      <div><span class="label">Estimasi Jangkauan:</span> <span class="nilai">1.000 – 5.000 Orang Nyata</span></div>
+      <div><span class="label">Jenis Layanan:</span> <span class="nilai">Promosi Konten / Komunitas Indonesia</span></div>
+    </div>
+    <div class="form-bidang">
+      <label>Pilih Jenis Akun:</label>
+      <select class="jenis-akun" data-harga-min="50000" data-harga-maks="200000">
+        <option value="">-- Pilih --</option>
+        <option value="Instagram">Instagram</option>
+        <option value="TikTok">TikTok</option>
+        <option value="YouTube">YouTube</option>
+        <option value="Facebook">Facebook</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="paket-card" id="paket3">
+    <div class="paket-header">
+      <span class="nama-paket">🌳 Paket Tumbuh Subur</span>
+      <span class="harga">Rp200.000 – Rp1.000.000</span>
+    </div>
+    <div class="detail">
+      <div><span class="label">Estimasi Jangkauan:</span> <span class="nilai">5.000 – 20.000 Orang Nyata</span></div>
+      <div><span class="label">Jenis Layanan:</span> <span class="nilai">Kampanye Digital & Pengembangan Komunitas</span></div>
+    </div>
+    <div class="form-bidang">
+      <label>Pilih Jenis Akun:</label>
+      <select class="jenis-akun" data-harga-min="200000" data-harga-maks="1000000">
+        <option value="">-- Pilih --</option>
+        <option value="Instagram">Instagram</option>
+        <option value="TikTok">TikTok</option>
+        <option value="YouTube">YouTube</option>
+        <option value="Facebook">Facebook</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="paket-card" id="paket4">
+    <div class="paket-header">
+      <span class="nama-paket">💎 Paket Profesional</span>
+      <span class="harga">Rp1.000.000 – Rp5.000.000</span>
+    </div>
+    <div class="detail">
+      <div><span class="label">Estimasi Jangkauan:</span> <span class="nilai">20.000 – 100.000 Orang Nyata</span></div>
+      <div><span class="label">Target & Layanan:</span> <span class="nilai">Pasar Indonesia / Strategi Pemasaran Lengkap</span></div>
+    </div>
+    <div class="form-bidang">
+      <label>Pilih Jenis Akun:</label>
+      <select class="jenis-akun" data-harga-min="1000000" data-harga-maks="5000000">
+        <option value="">-- Pilih --</option>
+        <option value="Instagram">Instagram</option>
+        <option value="TikTok">TikTok</option>
+        <option value="YouTube">YouTube</option>
+        <option value="Facebook">Facebook</option>
+        <option value="Kanal Berita">Kanal Berita/Bisnis</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="paket-card" id="paket5">
+    <div class="paket-header">
+      <span class="nama-paket">👑 Paket Kustom Sultan</span>
+      <span class="harga">Rp5.000.000 – Rp10.000.000+</span>
+    </div>
+    <div class="detail">
+      <div><span class="label">Estimasi Jangkauan:</span> <span class="nilai">>100.000 Orang Nyata</span></div>
+      <div><span class="label">Jenis Layanan:</span> <span class="nilai">Paket Kustom (Konten, Kampanye, Konsultasi, & Lainnya)</span></div>
+    </div>
+    <div class="form-bidang">
+      <label>Deskripsi Kebutuhan:</label>
+      <textarea id="kebutuhan-kustom" placeholder="Jelaskan kebutuhan lengkapmu..."></textarea>
+    </div>
+  </div>
+
+  <div class="paket-card">
+    <h3 style="margin-bottom:12px; color:#2f6b5c">📝 Formulir Pemesanan</h3>
+    <div class="form-bidang">
+      <label>Nama Lengkap:</label>
+      <input type="text" id="nama" placeholder="Masukkan namamu">
+    </div>
+    <div class="form-bidang">
+      <label>Nomor WhatsApp:</label>
+      <input type="tel" id="wa" placeholder="Contoh: 0853-8546-6756">
+    </div>
+    <div class="form-bidang">
+      <label>Link Akun Sosial Media:</label>
+      <input type="url" id="link-akun" placeholder="https://...">
+    </div>
+    <button id="btn-pesan">📩 Kirim Pesanan</button>
+    <div class="hasil" id="ringkasan"></div>
+  </div>
+
+</div>
+
+<script>
+const btnPesan = document.getElementById('btn-pesan');
+const ringkasan = document.getElementById('ringkasan');
+
+btnPesan.addEventListener('click', function(){
+  const nama = document.getElementById('nama').value.trim();
+  const wa = document.getElementById('wa').value.trim();
+  const linkAkun = document.getElementById('link-akun').value.trim();
+  const kebutuhanKustom = document.getElementById('kebutuhan-kustom').value.trim();
+  
+  let paketTerpilih = null;
+  let jenisAkunTerpilih = null;
+  let hargaMin = 0, hargaMaks = 0;
+  
+  document.querySelectorAll('.jenis-akun').forEach(select => {
+    if(select.value){
+      paketTerpilih = select.closest('.paket-card').querySelector('.nama-paket').textContent;
+      jenisAkunTerpilih = select.value;
+      hargaMin = parseInt(select.dataset.hargaMin);
+      hargaMaks = parseInt(select.dataset.hargaMaks);
+    }
+  });
+
+  if(!nama || !wa || !linkAkun || !paketTerpilih){
+    alert('⚠️ Lengkapi nama, WhatsApp, link akun, & pilih paket terlebih dahulu!');
+    return;
+  }
+
+  ringkasan.style.display = 'block';
+  ringkasan.innerHTML = `
+    <strong>✅ Ringkasan Pesanan</strong><br><br>
+    Nama: ${nama}<br>
+    WhatsApp: ${wa}<br>
+    Link Akun: ${linkAkun}<br>
+    Paket: ${paketTerpilih}<br>
+    Jenis Akun: ${jenisAkunTerpilih}<br>
+    Estimasi Harga: Rp${hargaMin.toLocaleString()} – Rp${hargaMaks.toLocaleString()}<br>
+    ${kebutuhanKustom ? 'Catatan: ' + kebutuhanKustom + '<br>' : ''}
+    <br>📩 Pesanan terkirim! Kami akan hubungi kamu dalam 1x24 jam.
+  `;
+
+  window.open(`https://wa.me/6285385466756?text=${encodeURIComponent(
+`Halo PT. Rimbun Digital Abadi, saya ingin memesan layanan:
+Nama: ${nama}
+WhatsApp: ${wa}
+Link Akun: ${linkAkun}
+Paket: ${paketTerpilih}
+Jenis Akun: ${jenisAkunTerpilih}
+Estimasi: Rp${hargaMin.toLocaleString()} – Rp${hargaMaks.toLocaleString()}
+${kebutuhanKustom ? 'Catatan: ' + kebutuhanKustom : ''}`
+  )}`, '_blank');
+});
+</script>
+</body>
+                                                                                                          </html>
+                                                                                                          
